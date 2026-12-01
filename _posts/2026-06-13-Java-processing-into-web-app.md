@@ -7,7 +7,7 @@ tags: [Processing, Game Dev, Computer Science, Portfolio, Tutorial]
 
 # How to Put Your Processing (.pde) Game Online (From Scratch!)
 
-If you have built a game inside the Processing desktop application on your computer and want to put it on a public website like GitHub Pages, this step-by-step guide will show you exactly how to do it. 
+If you have built a game inside the Processing desktop application on your computer and want to put it on a public website like GitHub Pages, this step-by-step guide will show you exactly how to do it.
 
 We will use a free library called **Processing.js**, which reads your Java-style game code and runs it directly inside any web browser. This guide assumes you are starting completely from scratch and know nothing about web development.
 
